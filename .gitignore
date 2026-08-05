@@ -1,0 +1,84 @@
+# Byte-compiled / optimized / DLL files
+pycache/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+**/.ipynb_checkpoints/
+
+
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+pyenv/
+.venv/
+
+#  FastText embedding files (BIG > 1GB)
+cc.fa.300.vec
+cc.fa.300.vec.gz
+
+#  Model checkpoints / saved models
+*.h5
+*.keras
+*.ckpt
+*.pb
+*.pkl
+*.joblib
+model_checkpoints/
+checkpoints/
+logs/
+*.log
+
+
+#  OS / IDE system files
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+desktop.ini
+.directory
+*.swp
+*.swo
+*~
+.nfs*
+
+
+.env
+.env.local
+config.ini
+secrets.json
+*.pem
+*.key
+credentials.json
+token.pickle
+
+
+#  Temporary / cache files
+*.tmp
+*.temp
+.cache/
+tmp/
+temp/
+
+*.pkl
+*.npy
+*.npz
+*.feather
+*.parquet
